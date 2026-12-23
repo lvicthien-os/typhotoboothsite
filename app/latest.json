@@ -1,10 +1,10 @@
 {
- "version": "1.0.6",
- "date": "2026-12-22T04:03:45.755Z",
- "notes": "Đổi tên thành Your Photobooth (giữ nguyên dữ liệu, bản quyền và cài đặt)\nMenu cài đặt sắp xếp lại: chế độ hoạt động tách riêng, 6 nhóm theo chức năng\nTên gọi thống nhất giữa menu và từng cửa sổ cài đặt",
- "size": 176498519,
- "sha256": "0a2a1dee0ac976ca4febc2eb9855b368d906899a11683218ef4bd8121b7f2672",
- "fileId": "1Uj3_KaVkdMqNic8hHw9g_LGsuhTj15rP",
- "file": "TYPHOTOBOOTH Setup 1.0.6.exe",
- "sig": "0VC17QNQIAoDHjZtDbYW3dyqm6ck8hFactUjYpSNclCiG1KCap6zsqenGm0_-mEddXpL_ma-lW55tkmjNrNqCw"
+ "version": "1.0.7",
+ "date": "2026-12-23T07:27:41.716Z",
+ "notes": "Dự án mới không còn tick sẵn khung của dự án trước; mỗi dự án có dấu tick riêng\nKhung khổ 2x6 tự tick \"In bằng máy in phụ\"\nSao chép dự án: giữ mọi cài đặt, không kèm ảnh đã chụp và đơn hàng\nẢnh mỗi sự kiện gộp theo loại (ảnh ghép, ảnh gốc, RAW, video); xoá hoặc chụp lại thì xoá hẳn file cũ\nNhiều máy cùng chạy: album của các máy được gộp lại. Hãy cập nhật tất cả các máy\nSửa thanh báo hết bản quyền che nút ở màn hình chụp",
+ "size": 176509146,
+ "sha256": "28c33c6a7dba7c507b420ca2b082e83ec95600e880289f42e307b095864a337c",
+ "fileId": "1H7g9PUSkFRU81KDcHvS8n8KzRdCo4Iay",
+ "file": "TYPHOTOBOOTH Setup 1.0.7.exe",
+ "sig": "t181XiClRRgztknbWuRlqRGgDYdxq7QYkBQpmCPoeMevqizSYQDEHq9iuq-GAuOlwawanXzOSA3ns62gweykBw"
 }
