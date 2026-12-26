@@ -1,10 +1,10 @@
 {
- "version": "1.0.7",
- "date": "2026-12-23T07:27:41.716Z",
- "notes": "Dự án mới không còn tick sẵn khung của dự án trước; mỗi dự án có dấu tick riêng\nKhung khổ 2x6 tự tick \"In bằng máy in phụ\"\nSao chép dự án: giữ mọi cài đặt, không kèm ảnh đã chụp và đơn hàng\nẢnh mỗi sự kiện gộp theo loại (ảnh ghép, ảnh gốc, RAW, video); xoá hoặc chụp lại thì xoá hẳn file cũ\nNhiều máy cùng chạy: album của các máy được gộp lại. Hãy cập nhật tất cả các máy\nSửa thanh báo hết bản quyền che nút ở màn hình chụp",
- "size": 176509146,
- "sha256": "28c33c6a7dba7c507b420ca2b082e83ec95600e880289f42e307b095864a337c",
- "fileId": "1H7g9PUSkFRU81KDcHvS8n8KzRdCo4Iay",
- "file": "TYPHOTOBOOTH Setup 1.0.7.exe",
- "sig": "t181XiClRRgztknbWuRlqRGgDYdxq7QYkBQpmCPoeMevqizSYQDEHq9iuq-GAuOlwawanXzOSA3ns62gweykBw"
+ "version": "1.0.8",
+ "date": "2026-12-26T08:12:32.918Z",
+ "notes": "Sửa bảng Trạng thái chia sẻ luôn hiện số 0: nay đếm đúng phiên chụp, ảnh và tờ in, kể cả sự kiện cũ\nVideo và boomerang không còn bị tính vào số ảnh đã chụp\nẢnh 2x6 đếm theo số tờ giấy; phiên chưa in không còn bị tính là 1 tờ\nNhật ký xuất ra hiện đúng giờ chụp",
+ "size": 176509803,
+ "sha256": "44a45af5bbb845ba77de208024cfe26df5618bdac4722811ff2b96cf7d2645c7",
+ "fileId": "18oRPY4YkH5lZME82haDQNGX6zCnkGVD8",
+ "file": "TYPHOTOBOOTH Setup 1.0.8.exe",
+ "sig": "LUhB-8o7ImUJ6IW94f7TxdB06o0RJR_oTUc3pNW93SoaZDaJDqe8tpzK1zruj86JF35z9a2v3FpaJStGmOilBw"
 }
