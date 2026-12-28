@@ -1,10 +1,10 @@
 {
- "version": "1.2.0",
- "date": "2026-12-28T06:13:36.186Z",
- "notes": "",
- "size": 155532863,
- "sha256": "4e38cfb6246ba5c7c7a3534a022246bf74a2b51d860c4bd05350f17a281d9f3e",
- "fileId": "1Z7JiqZXQ9FrlZbCSA-QdQqHsACgR-Iv8",
- "file": "TYPHOTOBOOTH Setup 1.2.0.exe",
- "sig": "zU3bV45wlecw82WRhxGD49xMMULitt83PjdPtEOu-KgFiMAK-IdshMPTMX4UHXuvtTaVHHYTjcZFAn_oyps0Ag"
+ "version": "1.2.1",
+ "date": "2026-12-28T09:02:18.627Z",
+ "notes": "Trợ giúp có nút mở trang hướng dẫn có hình trên web\nHướng dẫn rõ hơn cách in dải 2x6 và kết nối máy ảnh Canon, Sony\nBỏ hai công tắc chưa dùng được trong Cài đặt phiên chụp",
+ "size": 155535537,
+ "sha256": "a529e1a1106da331b3d189cbaf2a4b3c68b70b37d389726827a189d9495d34df",
+ "fileId": "1VwK-2WvuPczp97ec1UXWrUkFmG5iAIu1",
+ "file": "TYPHOTOBOOTH Setup 1.2.1.exe",
+ "sig": "IwaEX_3JIcE1PkJ3i87t1QIqHU6BiZvZ-5GrnUBvIjW2XhfLkzicc4G4zLqoLUxdJLXOMv67lIbAOIbyRZThAA"
 }
