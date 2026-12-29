@@ -1,10 +1,10 @@
 {
- "version": "1.2.1",
- "date": "2026-12-28T09:02:18.627Z",
- "notes": "Trợ giúp có nút mở trang hướng dẫn có hình trên web\nHướng dẫn rõ hơn cách in dải 2x6 và kết nối máy ảnh Canon, Sony\nBỏ hai công tắc chưa dùng được trong Cài đặt phiên chụp",
- "size": 155535537,
- "sha256": "a529e1a1106da331b3d189cbaf2a4b3c68b70b37d389726827a189d9495d34df",
- "fileId": "1VwK-2WvuPczp97ec1UXWrUkFmG5iAIu1",
- "file": "TYPHOTOBOOTH Setup 1.2.1.exe",
- "sig": "IwaEX_3JIcE1PkJ3i87t1QIqHU6BiZvZ-5GrnUBvIjW2XhfLkzicc4G4zLqoLUxdJLXOMv67lIbAOIbyRZThAA"
+ "version": "1.3.0",
+ "date": "2026-12-29T05:11:18.135Z",
+ "notes": "Mới: Điều khiển từ xa. Các máy dùng chung mã bản quyền chỉnh được cài đặt của nhau qua Internet: máy ảnh, máy in, màn hình, khung chụp, cách chụp, màu ảnh\nGhép hai máy một lần bằng mã 6 số trong mục Hệ thống, Điều khiển từ xa. Cả hai máy đều cần cập nhật bản này\nMáy đang có khách chụp thì thay đổi chờ khách xong mới áp dụng",
+ "size": 155555529,
+ "sha256": "b43adf63d78b931934ac377939eda3e1e91c1b1b46d9d22836e9999d3456ff0c",
+ "fileId": "1orXxTuSFPVaHBKaf4r526UyQrsReYCq6",
+ "file": "TYPHOTOBOOTH Setup 1.3.0.exe",
+ "sig": "mAcmpoLPPzWrAl3E7dIZvE_p-oLfMEJDOnEBzaZyy-BEqcVzFw3M3Gm8K3dwiw7pNcZkG2SJCYmyCGs1uHgkCQ"
 }
