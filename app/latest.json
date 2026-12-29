@@ -1,10 +1,10 @@
 {
- "version": "1.3.1",
- "date": "2026-12-29T06:12:07.053Z",
- "notes": "Thiết kế khung ảnh làm lại: khung vừa màn hình, phóng to thu nhỏ, bắt dính thẳng hàng, chọn nhiều ô, dàn đều, tự lưu, soát khung báo ô bị đè\nTạo khung từ hình ảnh: tự đục lỗ vùng sọc ô caro và ảnh mẫu trời xanh đồi cỏ của Canva\nCó 6 khung mẫu cưới mới. Khung bạn đã sửa hoặc đang dùng trong sự kiện vẫn giữ nguyên\nTrang quản trị tiếng Anh đã dịch hết phần mô tả\nĐiều khiển từ xa được cho phép sẵn; muốn tắt thì vào Hệ thống, Điều khiển từ xa",
- "size": 155807367,
- "sha256": "5efc97335ec9b133b62b914a89da36b080b996b359a32430efea7a81528fa00d",
- "fileId": "1-9Ts4Pu2_yfq8pCTGXtSnQYFY1wIKl6A",
- "file": "TYPHOTOBOOTH Setup 1.3.1.exe",
- "sig": "AwDrAsqP51vDg0XuFlpfq9D-VCj-2njLreSHQkp9jeLfBS9ggwkg-MR5VqH_UVye15FQiHB9DXWK_ECBMMcfCQ"
+ "version": "1.3.2",
+ "date": "2026-12-29T07:01:50.771Z",
+ "notes": "Cài đặt từ xa: dòng \"Đang cài đặt máy…\" chuyển thành một dải riêng trên cùng cửa sổ, không còn che nút thu nhỏ của màn thiết kế khung",
+ "size": 155807584,
+ "sha256": "eb4cc9e7f387b2b2e7359a7f7981a946df7a25720aaccb9756bd99067c3c73b0",
+ "fileId": "10uuxerA8YfwMogshwbo7vRzngnYGL9xF",
+ "file": "TYPHOTOBOOTH Setup 1.3.2.exe",
+ "sig": "_wVo52iDn56j25xvXxqep4a1XbX5XL0Ucl0DCRUOwoJGinSDoJoslEEo1LycpD4guwT_h13wJg6J64SfTcg1BA"
 }
