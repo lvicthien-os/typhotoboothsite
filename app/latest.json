@@ -1,10 +1,10 @@
 {
- "version": "1.3.2",
- "date": "2026-12-29T07:01:50.771Z",
- "notes": "Cài đặt từ xa: dòng \"Đang cài đặt máy…\" chuyển thành một dải riêng trên cùng cửa sổ, không còn che nút thu nhỏ của màn thiết kế khung",
- "size": 155807584,
- "sha256": "eb4cc9e7f387b2b2e7359a7f7981a946df7a25720aaccb9756bd99067c3c73b0",
- "fileId": "10uuxerA8YfwMogshwbo7vRzngnYGL9xF",
- "file": "TYPHOTOBOOTH Setup 1.3.2.exe",
- "sig": "_wVo52iDn56j25xvXxqep4a1XbX5XL0Ucl0DCRUOwoJGinSDoJoslEEo1LycpD4guwT_h13wJg6J64SfTcg1BA"
+ "version": "1.4.0",
+ "date": "2026-12-30T06:47:36.441Z",
+ "notes": "- Điều khiển bằng điện thoại: vào litstudio.app/dieu-khien, đăng nhập bằng email và key bản quyền để xem lượt chụp, số tờ in, bấm chụp, chụp lại và in từ xa\n- Máy quản lý: khi nhập key, chọn máy này là máy trạm sự kiện hay máy quản lý. Máy quản lý không tính vào số máy của bản quyền\n- Nhân viên quét mã QR riêng của từng máy trạm, huỷ được từng người\n- Dùng thử 2 ngày: đăng nhập Gmail để bắt đầu. Máy đã có mã kích hoạt không bị ảnh hưởng",
+ "size": 155819865,
+ "sha256": "581d6d003c51d74ad4cf42628c6559609e5bc9067fa8e957343e8b58f9a16b5e",
+ "fileId": "10PGOqoJIjdAf5VS1rcq-aTw4GPQzHTGB",
+ "file": "TYPHOTOBOOTH Setup 1.4.0.exe",
+ "sig": "VzIf57lUqZTJoGMxBTTU23xTTDjwTXLEgHMFlRgnXrrn42m1OMhRfr9ngkXeYdBn43-mpKcNREmhlqQ8RQcACg"
 }
