@@ -1,10 +1,10 @@
 {
- "version": "1.4.0",
- "date": "2026-12-30T06:47:36.441Z",
- "notes": "- Điều khiển bằng điện thoại: vào litstudio.app/dieu-khien, đăng nhập bằng email và key bản quyền để xem lượt chụp, số tờ in, bấm chụp, chụp lại và in từ xa\n- Máy quản lý: khi nhập key, chọn máy này là máy trạm sự kiện hay máy quản lý. Máy quản lý không tính vào số máy của bản quyền\n- Nhân viên quét mã QR riêng của từng máy trạm, huỷ được từng người\n- Dùng thử 2 ngày: đăng nhập Gmail để bắt đầu. Máy đã có mã kích hoạt không bị ảnh hưởng",
- "size": 155819865,
- "sha256": "581d6d003c51d74ad4cf42628c6559609e5bc9067fa8e957343e8b58f9a16b5e",
- "fileId": "10PGOqoJIjdAf5VS1rcq-aTw4GPQzHTGB",
- "file": "TYPHOTOBOOTH Setup 1.4.0.exe",
- "sig": "VzIf57lUqZTJoGMxBTTU23xTTDjwTXLEgHMFlRgnXrrn42m1OMhRfr9ngkXeYdBn43-mpKcNREmhlqQ8RQcACg"
+ "version": "1.5.0",
+ "date": "2026-12-30T10:05:58.859Z",
+ "notes": "- Chỉnh cài đặt máy từ điện thoại: vào adminptb.litstudio.app, đăng nhập bằng email và key bản quyền để đổi thông số máy ảnh, máy in và màn hình chờ\n- Chỉ chủ tiệm chỉnh được cài đặt. Nhân viên quét QR vẫn chỉ chụp và in\n- Nút chụp nhanh: khách bấm hình máy ảnh ở góc dưới bên phải để chụp ngay, không chờ đếm hết giây. Bật trong Trình thiết kế giao diện, mục Màn hình chụp",
+ "size": 155824867,
+ "sha256": "00a197352ba799683eb70578bcc476328849bb44a6ac275baa520e1327757368",
+ "fileId": "1J4Gm1pI5RjyXW0Q_EBPmedyYCn9Z1LXl",
+ "file": "TYPHOTOBOOTH Setup 1.5.0.exe",
+ "sig": "XA_jRmhQ80nfCSL5nA5ybbaFzu_bAz12CiaN6NtPeHJyul0rm0UNEJaFbu91Izx-5Hs7L1d5aQA5tU7Xdnr-AA"
 }
