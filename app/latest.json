@@ -1,10 +1,10 @@
 {
- "version": "1.7.0",
- "date": "2026-12-31T05:59:03.920Z",
- "notes": "- 3 giây cuối trước khi chụp, mũi tên và chữ \"Nhìn lên máy ảnh\" nháy đổi màu để khách chú ý\n- Màn xem lại trước khi ghép: chạm vào ảnh để phóng to, chuyển ảnh và chụp lại ngay tại đó\n- Báo khi máy in hết giấy, kẹt giấy, mở nắp hoặc mất kết nối. Cần chọn đúng tên máy in trong Thiết lập máy in\n- Màn hình khách có tiếng Anh, gồm cả màn bán hàng. Bật ở Trình thiết kế giao diện, Màn hình chào, Cài đặt, Ngôn ngữ màn hình khách\n- Nhập sai mã PIN 5 lần thì khoá 30 giây, và nhắc đổi khi mã PIN vẫn là 1234",
- "size": 155847514,
- "sha256": "7846c48ab310ceac43429cefede206367291fbeab7d607258232797703e6e7f5",
- "fileId": "16nYoqh-d60d94xUVUSAe3LPt97lWEWp6",
- "file": "TYPHOTOBOOTH Setup 1.7.0.exe",
- "sig": "AHoWa1oqe8SXD27VrY6JGrbmu65ihtKhlpXlUoyVZcwGG5S88P7oOiyLCRH5m61I9KCJDF38pQBJ0znjDVttBg"
+ "version": "1.7.1",
+ "date": "2026-12-31T08:01:43.320Z",
+ "notes": "- Khách chụp bằng tiếng Anh thì mã QR mở sẵn trang ảnh tiếng Anh, cả mã trên màn hình và mã in trên ảnh\n- 3 giây cuối trước khi chụp, mũi tên và chữ \"Nhìn lên máy ảnh\" nháy đổi màu để khách chú ý\n- Màn xem lại trước khi ghép: chạm vào ảnh để phóng to, chuyển ảnh và chụp lại ngay tại đó\n- Báo khi máy in hết giấy, kẹt giấy, mở nắp hoặc mất kết nối. Cần chọn đúng tên máy in trong Thiết lập máy in\n- Màn hình khách có tiếng Anh, gồm cả màn bán hàng. Bật ở Trình thiết kế giao diện, Màn hình chào, Cài đặt, Ngôn ngữ màn hình khách\n- Nhập sai mã PIN 5 lần thì khoá 30 giây, và nhắc đổi khi mã PIN vẫn là 1234",
+ "size": 155848354,
+ "sha256": "dfcc9d478a147a73c8db61aca6ea63fcdf9dba4d37acf6f02b53e9937cc079b7",
+ "fileId": "1McW4K5uI6Uw1KTJAcYqtqe5l9Xy4KKml",
+ "file": "TYPHOTOBOOTH Setup 1.7.1.exe",
+ "sig": "xw4IpS0N0eRpHmNd8emUrjoEA5sINZ9alpT2KZxxR06iimbYSoLPKxuMIN2SeJiEiS8cSrddAvLDz0VKYgU-DA"
 }
