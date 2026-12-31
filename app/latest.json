@@ -1,10 +1,10 @@
 {
- "version": "1.6.0",
- "date": "2026-12-30T11:25:04.532Z",
- "notes": "- Trang Tổng quan có thêm Số liệu chụp và in: số ảnh đã chụp, số tờ đã in của dự án đang mở, của cả máy và của mọi máy cùng bản quyền\n- Xoá lượt chụp thì số giảm theo. Xoá dự án thì số của máy vẫn giữ nguyên\n- Muốn thấy số của máy khác, hãy cập nhật bản này trên mọi máy và mở app khi có mạng",
- "size": 155827761,
- "sha256": "105c0bfb3b69d7e40c9d6978bce8cce014c3ddef62693efdea3aededfb760ad8",
- "fileId": "1XexRwD1hlITsqtZZ6zoBuktnNAwtlmQ7",
- "file": "TYPHOTOBOOTH Setup 1.6.0.exe",
- "sig": "6774cxPGTDsZ7CB3SL7e1NPbLnfruTaqaWHw-uAaNmfLWt4xpqwWG2mqe46nBuhxuw22IH9p-6dygEW4nqy1DQ"
+ "version": "1.7.0",
+ "date": "2026-12-31T05:59:03.920Z",
+ "notes": "- 3 giây cuối trước khi chụp, mũi tên và chữ \"Nhìn lên máy ảnh\" nháy đổi màu để khách chú ý\n- Màn xem lại trước khi ghép: chạm vào ảnh để phóng to, chuyển ảnh và chụp lại ngay tại đó\n- Báo khi máy in hết giấy, kẹt giấy, mở nắp hoặc mất kết nối. Cần chọn đúng tên máy in trong Thiết lập máy in\n- Màn hình khách có tiếng Anh, gồm cả màn bán hàng. Bật ở Trình thiết kế giao diện, Màn hình chào, Cài đặt, Ngôn ngữ màn hình khách\n- Nhập sai mã PIN 5 lần thì khoá 30 giây, và nhắc đổi khi mã PIN vẫn là 1234",
+ "size": 155847514,
+ "sha256": "7846c48ab310ceac43429cefede206367291fbeab7d607258232797703e6e7f5",
+ "fileId": "16nYoqh-d60d94xUVUSAe3LPt97lWEWp6",
+ "file": "TYPHOTOBOOTH Setup 1.7.0.exe",
+ "sig": "AHoWa1oqe8SXD27VrY6JGrbmu65ihtKhlpXlUoyVZcwGG5S88P7oOiyLCRH5m61I9KCJDF38pQBJ0znjDVttBg"
 }
