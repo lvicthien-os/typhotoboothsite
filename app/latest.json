@@ -1,10 +1,10 @@
 {
- "version": "1.7.1",
- "date": "2026-12-31T08:01:43.320Z",
- "notes": "- Khách chụp bằng tiếng Anh thì mã QR mở sẵn trang ảnh tiếng Anh, cả mã trên màn hình và mã in trên ảnh\n- 3 giây cuối trước khi chụp, mũi tên và chữ \"Nhìn lên máy ảnh\" nháy đổi màu để khách chú ý\n- Màn xem lại trước khi ghép: chạm vào ảnh để phóng to, chuyển ảnh và chụp lại ngay tại đó\n- Báo khi máy in hết giấy, kẹt giấy, mở nắp hoặc mất kết nối. Cần chọn đúng tên máy in trong Thiết lập máy in\n- Màn hình khách có tiếng Anh, gồm cả màn bán hàng. Bật ở Trình thiết kế giao diện, Màn hình chào, Cài đặt, Ngôn ngữ màn hình khách\n- Nhập sai mã PIN 5 lần thì khoá 30 giây, và nhắc đổi khi mã PIN vẫn là 1234",
- "size": 155848354,
- "sha256": "dfcc9d478a147a73c8db61aca6ea63fcdf9dba4d37acf6f02b53e9937cc079b7",
- "fileId": "1McW4K5uI6Uw1KTJAcYqtqe5l9Xy4KKml",
- "file": "TYPHOTOBOOTH Setup 1.7.1.exe",
- "sig": "xw4IpS0N0eRpHmNd8emUrjoEA5sINZ9alpT2KZxxR06iimbYSoLPKxuMIN2SeJiEiS8cSrddAvLDz0VKYgU-DA"
+ "version": "1.7.2",
+ "date": "2026-12-31T10:24:42.436Z",
+ "notes": "- Sửa lỗi cài đặt từ xa: thêm khung thì đứng ở \"Đang gửi thay đổi...\" và máy kia không nhận được khung\n- Cài đặt từ xa: ảnh khung chỉ gửi một lần, sửa khung tiếp trong lúc chờ được; dải trên cùng báo khi ảnh đang gửi\n- Khách chụp bằng tiếng Anh thì mã QR mở sẵn trang ảnh tiếng Anh, cả mã trên màn hình và mã in trên ảnh\n- 3 giây cuối trước khi chụp, mũi tên và chữ \"Nhìn lên máy ảnh\" nháy đổi màu để khách chú ý\n- Màn xem lại trước khi ghép: chạm vào ảnh để phóng to, chuyển ảnh và chụp lại ngay tại đó\n- Báo khi máy in hết giấy, kẹt giấy, mở nắp hoặc mất kết nối. Cần chọn đúng tên máy in trong Thiết lập máy in\n- Màn hình khách có tiếng Anh, gồm cả màn bán hàng. Bật ở Trình thiết kế giao diện, Màn hình chào, Cài đặt, Ngôn ngữ màn hình khách\n- Nhập sai mã PIN 5 lần thì khoá 30 giây, và nhắc đổi khi mã PIN vẫn là 1234",
+ "size": 155847797,
+ "sha256": "10cd75565c81885248979cb96d6584a86603ecd4b3aaf6007ca4942b158ed004",
+ "fileId": "1yDAhGAtntQTOMXEODycQq3nV1Rbg-OEp",
+ "file": "TYPHOTOBOOTH Setup 1.7.2.exe",
+ "sig": "qnNauDt92qIinSWj4YC4cHaxvH0cgiTOT2pM7AN_yk4_0P3WRmKbHC1fr-pU0WhFk2CSoMryQt-cFYJaqFeyBA"
 }
